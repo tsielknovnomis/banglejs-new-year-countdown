@@ -1,0 +1,14 @@
+{
+  "id": "nycount",
+  "name": "New Year Countdown",
+  "shortName": "New Year",
+  "version": "0.02",
+  "author": "tsielknovnomis",
+  "description": "Countdown to local New Year's midnight, then show elapsed time with a brief fireworks animation.",
+  "icon": "app.png",
+  "tags": "tool,time",
+  "supports": ["BANGLEJS2"],
+  "storage": [
+    {"name": "nycount.app.js", "url": "app.js"}
+  ]
+}
